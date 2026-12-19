@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="AMG: Atlanta Meet The Groomers in Atlanta, Georgia — pet grooming and bathing, boarding and day care at 340 McDaniel St SW. Call (404) 573-0317." />
+<link rel="icon" href="data:," />
+<title>AMG: Atlanta Meet The Groomers — Atlanta, GA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{--bg:#fdf3e7;--surface:#fffaf2;--ink:#2e2018;--muted:#7d6a58;--accent:#c4502b;--gold:#e0a32e;--line:#f0ddc4}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",system-ui,sans-serif;font-size:17px;line-height:1.55}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  header{padding:64px 0 8px;text-align:center}
+  .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:13px;color:var(--accent);font-weight:600}
+  h1{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:clamp(40px,7.5vw,72px);line-height:1.05;margin:14px 0 10px}
+  h1 span{color:var(--accent)}
+  .sub{color:var(--muted);max-width:48ch;margin:0 auto 22px}
+  .rating{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--surface);font-weight:600}
+  .stars{color:var(--gold);letter-spacing:2px}
+  .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:26px 0 8px}
+  .btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none}
+  .btn-call{background:var(--accent);color:#fff6ea}
+  .btn-ghost{border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+  section{padding:44px 0 6px}
+  h2{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:28px;margin:0 0 18px}
+  h2::after{content:"";display:block;width:52px;height:3px;background:var(--gold);margin-top:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  blockquote{margin:0;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 20px}
+  blockquote p{margin:0 0 8px;font-size:17px}
+  blockquote cite{color:var(--muted);font-size:14px;font-style:normal}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:640px){.cols{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse}
+  td{padding:9px 0;border-bottom:1px solid var(--line)}
+  td:last-child{text-align:right;color:var(--muted)}
+  footer{padding:44px 0 90px;color:var(--muted);font-size:14px;text-align:center}
+  .callbar{position:fixed;left:0;right:0;bottom:0;background:var(--accent);color:#fff6ea;text-align:center;padding:15px;font-weight:700;text-decoration:none;font-size:17px}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <p class="kicker">McDaniel Street · Atlanta</p>
+  <h1>Atlanta Meet <span>The Groomers</span></h1>
+  <p class="sub">Grooming, bathing, boarding and day care for Atlanta pets — pampering your pet as much as possible, right on McDaniel Street.</p>
+  <p class="rating"><span class="stars">★★★★★</span> 4.7 · 70 Google reviews</p>
+  <div class="cta">
+    <a class="btn btn-call" href="tel:+14045730317">Call (404) 573-0317</a>
+    <a class="btn btn-ghost" href="#visit">Hours &amp; directions</a>
+  </div>
+</header>
+
+<section class="wrap">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card"><h3>Full groom</h3><p>A complete groom that sends your pet home clean, tidy and looking sharp.</p></div>
+    <div class="card"><h3>Grooming &amp; bathing</h3><p>Baths and grooming care for dogs and cats, handled with patience.</p></div>
+    <div class="card"><h3>Colouring</h3><p>Pet-safe colouring for a look that stands out at the park.</p></div>
+    <div class="card"><h3>Boarding</h3><p>Overnight boarding with people who know your pet by name.</p></div>
+    <div class="card"><h3>Day care</h3><p>Day care while you are at work, so your pet is never home alone all day.</p></div>
+    <div class="card"><h3>Call to book</h3><p>Call (404) 573-0317 to book a groom, a boarding stay or a day of care.</p></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>What pet parents say</h2>
+  <div class="grid">
+    <blockquote><p>“They cleaned my baby up nicely and did well for the coloring as well.”</p><cite>— Kaniah F., Google review</cite></blockquote>
+    <blockquote><p>“Amazing experience for my pup.”</p><cite>— Lee B., Google review</cite></blockquote>
+    <blockquote><p>“Yasmine did such a great job with her.”</p><cite>— Stefanie B., Google review</cite></blockquote>
+  </div>
+</section>
+
+<section class="wrap" id="visit">
+  <h2>Visit</h2>
+  <div class="cols">
+    <div>
+      <h3 style="margin-top:0">Hours</h3>
+      <table>
+        <tr><td>Wednesday – Saturday</td><td>10:00 AM – 6:00 PM</td></tr>
+        <tr><td>Sunday – Tuesday</td><td>Closed</td></tr>
+      </table>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Find us</h3>
+      <p>340 McDaniel St SW<br />Atlanta, GA 30310</p>
+      <p><a href="tel:+14045730317" style="color:var(--accent);font-weight:600">(404) 573-0317</a></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=AMG+Atlanta+Meet+The+Groomers+340+McDaniel+St+SW+Atlanta+GA" style="color:var(--accent)">Get directions →</a></p>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  AMG: Atlanta Meet The Groomers · 340 McDaniel St SW, Atlanta, GA · (404) 573-0317
+</footer>
+<a class="callbar" href="tel:+14045730317">Call the groomers — (404) 573-0317</a>
+</body>
+</html>
